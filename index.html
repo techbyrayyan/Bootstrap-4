@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="css/style.css">]
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/ea49b7d84d.js" crossorigin="anonymous"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+</head>
+
+<body>
+  <!-- ===================================================navbar========================================= -->
+  <nav class="navbar navbar-expand-lg bg-white border-bottom">
+    <div class="container-fluid">
+      <!-- Logo Image -->
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <div class="rayyan38">
+          <img src="img/logo (1).png" width="120px" height="30px" alt="Logo" class="me-2">
+        </div>
+        <!-- <span class="fw-bold fs-4">reobiz</span> -->
+      </a>
+
+      <!-- Toggler for mobile -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navbar items -->
+      <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+        <ul class="navbar-nav mb-2 mb-lg-0 gap-4">
+          <li class="nav-item">
+            <a class="nav-link text-primary fw-bold" href="index.html">HOME</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-dark" href="about.html">ABOUT</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-dark" href="services.html">SERVICES</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-dark" href="portfolio.html">PORTFOLIOS</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-dark" href="team.html">TEAM</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-dark" href="blog.html">BLOG</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-dark" href="contact.html">CONTACT</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Right icons -->
+      <div class="d-flex align-items-center gap-3">
+        <!-- Search icon -->
+        <div class="rayyan21">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================================header================================================= -->
+
+
+  <!-- Hero Slider -->
+  <div id="heroSlider" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+
+      <!-- Slide 1 -->
+      <div class="carousel-item active">
+        <div class="position-relative" style="height: 100vh;">
+          <!-- Background image -->
+          <img
+            src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260"
+            class="d-block w-100 h-100 object-fit-cover" alt="Hero Background">
+
+          <!-- Transparent Blue Box -->
+          <div
+            class="position-absolute top-50 start-0 translate-middle-y ms-5 p-5 bg-primary bg-opacity-75 text-white rounded-3"
+            style="max-width: 500px;">
+            <h1 class="fw-bold display-5" data-aos="fade-right">An Independent<br>Consulting Firm</h1>
+            <p class="mt-3">Lorem Ipsum is simply dummy text of the printing and type setting has been the industry's
+              standard dummy text</p>
+            <a href="#" class="btn btn-light mt-3 px-4 py-2 fw-bold">CONTACT US</a>
+          </div>
+
+          <!-- Custom Left Arrow -->
+      <!-- Custom Left Arrow -->
+<button
+class="position-absolute top-50 start-0 translate-middle-y ms-3 border-white rounded-circle"
+type="button" data-bs-target="#heroSlider" data-bs-slide="prev"
+style="width:60px; height:60px; background-color: transparent; border: 2px solid white;">
+<i class="fa-solid fa-less-than" style="color: white;"></i>
+</button>
+
+<!-- Custom Right Arrow -->
+<button
+class="position-absolute top-50 end-0 translate-middle-y me-3 border-white rounded-circle"
+type="button" data-bs-target="#heroSlider" data-bs-slide="next"
+style="width:60px; height:60px; background-color: transparent; border: 2px solid white;">
+<i class="fa-solid fa-greater-than" style="color: white;"></i>
+</button>
+
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-item">
+        <div class="position-relative" style="height: 100vh;">
+          <img
+            src="https://images.pexels.com/photos/3184300/pexels-photo-3184300.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260"
+            class="d-block w-100 h-100 object-fit-cover" alt="Hero 2">
+
+          <div
+            class="position-absolute top-50 start-0 translate-middle-y ms-5 p-5 bg-primary bg-opacity-75 text-white rounded-3"
+            style="max-width: 500px;">
+            <h1 class="fw-bold display-5" data-aos="fade-right">We Build Smart<br>Solutions for You</h1>
+            <p class="mt-3">We create success strategies tailored to your business needs and vision.</p>
+            <a href="#" class="btn btn-light mt-3 px-4 py-2 fw-bold">LEARN MORE</a>
+          </div>
+
+          <!-- Custom Left Arrow -->
+<button
+  class="position-absolute top-50 start-0 translate-middle-y ms-3 border-white rounded-circle"
+  type="button" data-bs-target="#heroSlider" data-bs-slide="prev"
+  style="width:60px; height:60px; background-color: transparent; border: 2px solid white;">
+  <i class="fa-solid fa-less-than" style="color: white;"></i>
+</button>
+
+<!-- Custom Right Arrow -->
+<button
+  class="position-absolute top-50 end-0 translate-middle-y me-3 border-white rounded-circle"
+  type="button" data-bs-target="#heroSlider" data-bs-slide="next"
+  style="width:60px; height:60px; background-color: transparent; border: 2px solid white;">
+  <i class="fa-solid fa-greater-than" style="color: white;"></i>
+</button>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ======================================about===================================== -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Card 1 -->
+        <div class="col-md-6 col-lg-3" data-aos="zoom-in" 
+        onmouseover="this.style.transform='scale(0.8)'; this.style.transition='0.3s';"
+          onmouseout="this.style.transform='scale(1)';" alt="Ren">
+          <div class="bg-primary bg-opacity-10 p-4 rounded text-center shadow-sm h-100">
+            <img src="img/process-1.png" alt="Solution Focused" width="60" class="mb-3">
+            <h5 class="fw-bold">Solution Focused</h5>
+            <p class="mb-0">We always provide people a complete solution focused of any business.</p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-6 col-lg-3" data-aos="zoom-in" onmouseover="this.style.transform='scale(0.8)'; this.style.transition='0.3s';"
+          onmouseout="this.style.transform='scale(1)';" alt="Ren">
+          <div class="bg-primary bg-opacity-10 p-4 rounded text-center shadow-sm h-100">
+            <img src="img/consulting-1.png" alt="Customer Oriented" width="60" class="mb-3">
+            <h5 class="fw-bold">Customer Oriented</h5>
+            <p class="mb-0">We are customer focused provide a best solution of business.</p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-6 col-lg-3" data-aos="zoom-in" onmouseover="this.style.transform='scale(0.8)'; this.style.transition='0.3s';"
+          onmouseout="this.style.transform='scale(1)';" alt="Ren">
+          <div class="bg-primary bg-opacity-10 p-4 rounded text-center shadow-sm h-100">
+            <img src="img/security-1.png" alt="Success Rate" width="60" class="mb-3">
+
+            <h5 class="fw-bold">99.99% Success</h5>
+            <p class="mb-0">Our success rate almost 100% - ensures goal of any type business.</p>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-md-6 col-lg-3" data-aos="zoom-in" onmouseover="this.style.transform='scale(0.8)'; this.style.transition='0.3s';"
+          onmouseout="this.style.transform='scale(1)';" alt="Ren">
+          <div class="bg-primary bg-opacity-10 p-4 rounded text-center shadow-sm h-100">
+            <img src="img/target-1.png" alt="Decision Maker" width="60" class="mb-3">
+
+            <h5 class="fw-bold">Decision Maker</h5>
+            <p class="mb-0">We always provide people a complete solution focused of any business.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- ===================================================== blog =======================================-- -->
+  <div class="rayyan26 container">
+    <div class="container">
+      <div class="row align-items-center">
+
+        <!-- Left: Human Images -->
+        <div class="col-lg-6 d-flex justify-content-center mb-4 mb-lg-0" data-aos="fade-right">
+          <div class="d-flex">
+            <div class="rayyan25">
+              <img src="img/about-photo-min-1.png" class="img-fluid me-2" style="max-height: 400px;" alt="Person 2">
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Content -->
+        <div class="col-lg-6 ps-lg-5" data-aos="fade-left">
+          <p class="text-primary fw-bold">ABOUT US</p>
+          <h2 class="fw-bold mb-4 text-dark">Welcome to World Best<br>Business Company</h2>
+          <!-- Feature 1 -->
+          <div class="d-flex mb-4">
+            <div class="me-3">
+              <img src="img/icon1-1.png" class="img-fluid" style="width: 90px;" alt="Icon 1"
+                onmouseover="this.style.transform='scale(1.2)'; this.style.transition='0.3s';"
+                onmouseout="this.style.transform='scale(1)';" alt="Ren">
+            </div>
+            <div>
+              <h5 class="fw-bold text-dark">The ability to identify market-entry</h5>
+              <p class="text-muted mb-0">Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet eius modi
+                tempora data.</p>
+            </div>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="d-flex">
+            <div class="me-3">
+              <img src="img/icon2-1.png" class="img-fluid" style="width: 90px;" alt="Icon 2"
+                onmouseover="this.style.transform='scale(1.2)'; this.style.transition='0.3s';"
+                onmouseout="this.style.transform='scale(1)';" alt="Ren">
+            </div>
+            <div>
+              <h5 class="fw-bold text-dark">Ensure to increase of expected sales</h5>
+              <p class="text-muted mb-0">Find remarkable ideas is that this text has been the industry's standard
+                ever in business.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  </section>
+  <!-- ==============================================contact =====================================-->
+  <section class="py-5 text-center">
+    <div class="container" data-aos="fade-down">
+      <!-- Section Title -->
+      <p class="text-primary fw-semibold">SERVICES</p>
+      <h2 class="fw-bold mb-5">Our Best Services</h2>
+
+      <!-- Services Grid -->
+      <div class="row g-4">
+        <!-- Service Item -->
+        <div class="col-md-6 col-lg-3"  data-aos="zoom-in" onmouseover="this.style.transform='scale(0.8)'; this.style.transition='0.3s';"
+          onmouseout="this.style.transform='scale(1)';" alt="Ren">
+          <div class="rayyan27">
+            <div class="p-4 rounded">
+              <img src="img/bar-graph-1.png" alt="Business Analysis" class="mb-3" width="50">
+              <h5 class="fw-bold">Business Analysis</h5>
+              <p class="mb-0">We always provide people a complete solution focused of any business.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service Item -->
+        <div class="col-md-6 col-lg-3"  data-aos="zoom-in" onmouseover="this.style.transform='scale(0.8)'; this.style.transition='0.3s';"
+          onmouseout="this.style.transform='scale(1)';" alt="Ren">
+          <div class="rayyan28">
+            <div class="p-4 rounded">
+              <img src="img/012-dashboard-1.png" alt="Reports Analysis" class="mb-3" width="50">
+              <h5 class="fw-bold">Reports Analysis</h5>
+              <p class="mb-0">We always provide people a complete solution focused of any business.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service Item -->
+        <div class="col-md-6 col-lg-3" data-aos="zoom-in" onmouseover="this.style.transform='scale(0.8)'; this.style.transition='0.3s';"
+          onmouseout="this.style.transform='scale(1)';" alt="Ren">
+          <div class="rayyan29">
+            <div class="p-4  rounded">
+              <img src="img/019-money-1-1.png" alt="Profit Planning" class="mb-3" width="50">
+              <h5 class="fw-bold">Profit Planning</h5>
+              <p class="mb-0">We always provide people a complete solution focused of any business.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service Item -->
+        <div class="col-md-6 col-lg-3"  data-aos="zoom-in" onmouseover="this.style.transform='scale(0.8)'; this.style.transition='0.3s';"
+          onmouseout="this.style.transform='scale(1)';" alt="Ren">
+          <div class="rayyan31">
+            <div class="p-4 rounded">
+              <img src="img/002-signature-1.png" alt="Project Reporting" class="mb-3" width="50">
+              <h5 class="fw-bold">Project Reporting</h5>
+              <p class="mb-0">We always provide people a complete solution focused of any business.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service Item -->
+        <div class="col-md-6 col-lg-3"  data-aos="zoom-in" onmouseover="this.style.transform='scale(0.8)'; this.style.transition='0.3s';"
+          onmouseout="this.style.transform='scale(1)';" alt="Ren">
+          <div class="rayyan32">
+            <div class="p-4 rounded">
+              <img src="img/011-contract-1.png" alt="Estate Planning" class="mb-3" width="50">
+              <h5 class="fw-bold">Estate Planning</h5>
+              <p class="mb-0">We always provide people a complete solution focused of any business.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service Item -->
+        <div class="col-md-6 col-lg-3"  data-aos="zoom-in" onmouseover="this.style.transform='scale(0.8)'; this.style.transition='0.3s';"
+          onmouseout="this.style.transform='scale(1)';" alt="Ren">
+          <div class="rayyan33">
+            <div class="p-4 rounded">
+              <img src="img/014-shield-1.png" alt="Security Enhanced" class="mb-3" width="50">
+              <h5 class="fw-bold">Security Enhanced</h5>
+              <p class="mb-0">We always provide people a complete solution focused of any business.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service Item -->
+        <div class="col-md-6 col-lg-3" data-aos="zoom-in" onmouseover="this.style.transform='scale(0.8)'; this.style.transition='0.3s';"
+          onmouseout="this.style.transform='scale(1)';" alt="Ren">
+          <div class="rayyan34">
+            <div class="p-4  rounded">
+              <img src="img/007-cloud-storage-1.png" alt="Cloud Computing" class="mb-3" width="50">
+              <h5 class="fw-bold">Cloud Computing</h5>
+              <p class="mb-0">We always provide people a complete solution focused of any business.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service Item -->
+        <div class="col-md-6 col-lg-3" data-aos="zoom-in" onmouseover="this.style.transform='scale(0.8)'; this.style.transition='0.3s';"
+          onmouseout="this.style.transform='scale(1)';" alt="Ren">
+          <div class="rayyan35">
+            <div class="p-4 rounded">
+              <img src="img/bitcoin-1.png" alt="Cryptocurrency" class="mb-3" width="50">
+              <h5 class="fw-bold">Cryptocurrency</h5>
+              <p class="mb-0">We always provide people a complete solution focused of any business.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================portfolio================================= -->
+
+  <section class="py-5">
+    <div class="container" data-aos="fade-right">
+      <div class="row g-4">
+
+        <!-- Card 1 -->
+        <div class="col-md-6 col-lg-3" data-aos="fade-up"
+        data-aos-duration="3000" onmouseover="this.style.transform='scale(1.1)'; this.style.transition='0.9s';"
+          onmouseout="this.style.transform='scale(1)';" alt="Ren">
+          <div class="card text-white">
+            <img src="img/9.jpg" class="card-img" alt="Support Technology">
+            <div class="card-img-overlay d-flex flex-column justify-content-end">
+              <p class="mb-0">Consulting</p>
+              <h5 class="fw-bold">Support <br> Technology</h5>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-6 col-lg-3"data-aos="fade-up"
+        data-aos-duration="3000" onmouseover="this.style.transform='scale(1.1)'; this.style.transition='0.9s';"
+          onmouseout="this.style.transform='scale(1)';" alt="Ren">
+          <div class="card text-white">
+            <img src="img/1 (1).jpg" class="card-img" alt="Stock Market Analysis">
+            <div class="card-img-overlay d-flex flex-column justify-content-end">
+              <p class="mb-0">Marketing</p>
+              <h5 class="fw-bold">Stock Market <br> Analysis</h5>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-6 col-lg-3"data-aos="fade-up"
+        data-aos-duration="3000" onmouseover="this.style.transform='scale(1.1)'; this.style.transition='0.9s';"
+          onmouseout="this.style.transform='scale(1)';" alt="Ren">
+          <div class="card text-white">
+            <img src="img/2.jpg" class="card-img" alt="Sales Analysis">
+            <div class="card-img-overlay d-flex flex-column justify-content-end">
+              <p class="mb-0">Marketing</p>
+              <h5 class="fw-bold">Sales Analysis</h5>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-md-6 col-lg-3"data-aos="fade-up"
+        data-aos-duration="3000" onmouseover="this.style.transform='scale(1.1)'; this.style.transition='0.9s';"
+          onmouseout="this.style.transform='scale(1)';" alt="Ren">
+          <div class="card text-white">
+            <img src="img/3 (1).jpg" class="card-img" alt="Stock Investment">
+            <div class="card-img-overlay d-flex flex-column justify-content-end">
+              <p class="mb-0">Marketing</p>
+              <h5 class="fw-bold">Stock Investment</h5>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ====================================team===================================== -->
+
+  <section class="py-5 bg-light">
+    <div class="container-lg px-lg-5 px-4"> <!-- Key line for spacing -->
+      <div class="row align-items-center gx-5"> <!-- spacing between columns -->
+
+        <!-- Left Column -->
+        <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+          <h6 class="text-primary fw-bold text-uppercase">Let's Start</h6>
+          <h2 class="fw-bold">Start Your Business with <br> brainstorming</h2>
+
+          <!-- Progress Bars -->
+          <div class="mt-4">
+            <div class="d-flex justify-content-between">
+              <span class="fw-semibold">Business</span>
+              <span class="fw-bold">90%</span>
+            </div>
+            <div class="progress mb-3" style="height: 10px;">
+              <div class="progress-bar bg-primary progress-bar-striped" role="progressbar" style="width: 90%;"
+                aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+            </div>
+
+            <div class="d-flex justify-content-between">
+              <span class="fw-semibold">Consulting</span>
+              <span class="fw-bold">85%</span>
+            </div>
+            <div class="progress mb-3" style="height: 10px;">
+              <div class="progress-bar bg-primary progress-bar-striped" role="progressbar" style="width: 85%;"
+                aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+            </div>
+
+            <div class="d-flex justify-content-between">
+              <span class="fw-semibold">Strategy</span>
+              <span class="fw-bold">95%</span>
+            </div>
+            <div class="progress mb-4" style="height: 10px;">
+              <div class="progress-bar bg-primary progress-bar-striped" role="progressbar" style="width: 95%;"
+                aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
+            </div>
+          </div>
+
+          <!-- Button -->
+          <a href="#" class="btn btn-primary px-4 py-2 fw-semibold">Get Started</a>
+        </div>
+
+        <!-- Right Column -->
+        <div class="col-lg-6" data-aos="fade-left">
+          <img src="img/main-home-1.jpg" class="img-fluid rounded" alt="Business Planning">
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================services========================================== -->
+
+
+  <section class="bg-light py-5 text-center">
+    <div class="rayyan36">
+      <div class="container-lg px-4">
+
+        <!-- Heading -->
+        <p class="text-primary text-uppercase fw-semibold mb-1">Testimonials</p>
+        <h2 class="fw-bold mb-5">Customers Reviews</h2>
+
+        <!-- Testimonial Box -->
+        <div class="row justify-content-center bg-white shadow-sm rounded-3 overflow-hidden">
+
+          <!-- Image -->
+          <div class="col-md-6 p-0" data-aos="fade-zoom-in"
+          data-aos-easing="ease-in-back"
+          data-aos-delay="300"
+          data-aos-offset="0">
+            <img src="img/testimonial-img-1.jpg" class="img-fluid h-100 w-100 object-fit-cover" alt="Testimonial Image">
+          </div>
+
+          <!-- Content -->
+          <div class="col-md-6 d-flex flex-column justify-content-center align-items-center p-4" data-aos="fade-zoom-in"
+          data-aos-easing="ease-in-back"
+          data-aos-delay="300"
+          data-aos-offset="0">
+            <div class="fs-1 text-primary mb-3">“</div>
+            <p class="text-muted">
+              Capitalize on low hanging fruit to identify a ballpark value added activity to beta test.
+              Override the digital divide with additional clickthroughs from DevOps.
+              Nanotechnology immersion along the information highway.
+            </p>
+            <div class="d-flex align-items-center mt-3">
+              <img src="img/5-2.jpg" width="80px" height="80px" class="rounded-circle me-2" alt="User">
+              <div class="text-start">
+                <h6 class="mb-0 fw-bold">Monty Moni</h6>
+                <small class="text-muted">CEO, Keen IT Solution</small>
+              </div>
+            </div>
+
+
+            <!-- Logos -->
+            <div class="row mt-5 justify-content-center text-center g-6">
+              <div class="col-6 col-sm-2">
+                <img src="img/1-1.png" class="img-fluid" alt="Logo 1"
+                  onmouseover="this.style.transform='scale(1.2)'; this.style.transition='0.3s';"
+                  onmouseout="this.style.transform='scale(1)';" alt="Ren">
+              </div>
+              <div class="col-6 col-sm-2">
+                <img src="img/2-1.png" class="img-fluid" alt="Logo 2"
+                  onmouseover="this.style.transform='scale(1.2)'; this.style.transition='0.3s';"
+                  onmouseout="this.style.transform='scale(1)';" alt="Ren">
+              </div>
+              <div class="col-6 col-sm-2">
+                <img src="img/3-1.png" class="img-fluid" alt="Logo 3"
+                  onmouseover="this.style.transform='scale(1.2)'; this.style.transition='0.3s';"
+                  onmouseout="this.style.transform='scale(1)';" alt="Ren">
+              </div>
+              <div class="col-6 col-sm-2">
+                <img src="img/4-1.png" class="img-fluid" alt="Logo 4"
+                  onmouseover="this.style.transform='scale(1.2)'; this.style.transition='0.3s';"
+                  onmouseout="this.style.transform='scale(1)';" alt="Ren">
+              </div>
+            </div>
+
+          </div>
+        </div>
+  </section>
+
+  <!-- ===========================================our services=================================== -->
+
+  <section class="py-5 text-center">
+    <div class="container" data-aos="fade-left">
+      <p class="text-primary fw-semibold text-uppercase">Expert People</p>
+      <h2 class="fw-bold mb-3">Our Team Members</h2>
+      <p class="text-muted mb-5">Lorem ipsum dolor sit amet, consectetur adipiscing elit, <br>
+        sed do eiusmod data tempor incididunt ut labore et dolore magna.</p>
+
+      <div class="row g-4">
+        <!-- Member 1 -->
+        <div class="col-md-6 col-lg-3" data-aos="fade-up"
+        data-aos-duration="3000" onmouseover="this.style.transform='scale(1.1)'; this.style.transition='0.9s';"
+          onmouseout="this.style.transform='scale(1)';" alt="Ren">
+          <div class="card border-0 shadow-sm">
+            <img src="img/1-1.jpg" class="card-img-top" alt="Mike Jason">
+            <div class="card-body bg-light">
+              <h5 class="fw-bold mb-0">MIKE JASON</h5>
+              <small class="text-muted">Business Advisor</small>
+            </div>
+          </div>
+        </div>
+        <!-- Member 2 -->
+        <div class="col-md-6 col-lg-3" data-aos="fade-up"
+        data-aos-duration="3000" onmouseover="this.style.transform='scale(1.1)'; this.style.transition='0.9s';"
+          onmouseout="this.style.transform='scale(1)';" alt="Ren">
+          <div class="card border-0 shadow-sm">
+            <img src="img/8-2.jpg" class="card-img-top" alt="Francis Ibikunle">
+            <div class="card-body bg-light">
+              <h5 class="fw-bold mb-0">FRANCIS IBIKUNLE</h5>
+              <small class="text-muted">Senior Consultant</small>
+            </div>
+          </div>
+        </div>
+        <!-- Member 3 -->
+        <div class="col-md-6 col-lg-3" data-aos="fade-up"
+        data-aos-duration="3000" onmouseover="this.style.transform='scale(1.1)'; this.style.transition='0.9s';"
+          onmouseout="this.style.transform='scale(1)';" alt="Ren">
+          <div class="card border-0 shadow-sm">
+            <img src="img/9-1.jpg" class="card-img-top" alt="Ara Gates">
+            <div class="card-body bg-light">
+              <h5 class="fw-bold mb-0">ARA GATES</h5>
+              <small class="text-muted">Finance Consultant</small>
+            </div>
+          </div>
+        </div>
+        <!-- Member 4 -->
+        <div class="col-md-6 col-lg-3" data-aos="fade-up"
+        data-aos-duration="3000" onmouseover="this.style.transform='scale(1.1)'; this.style.transition='0.9s';"
+          onmouseout="this.style.transform='scale(1)';" alt="Ren">
+          <div class="card border-0 shadow-sm">
+            <img src="img/4-1.jpg" class="card-img-top" alt="Claire Divas">
+            <div class="card-body bg-light">
+              <h5 class="fw-bold mb-0">CLAIRE DIVAS</h5>
+              <small class="text-muted">Business Advisor</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================our about=================================== -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-0 shadow-lg">
+        <!-- Contact Form -->
+        <div class="col-lg-8 bg-white p-5">
+          <p class="text-primary fw-semibold text-uppercase">Contact Us</p>
+          <h2 class="fw-bold mb-4">Get In Touch</h2>
+          <form>
+            <div class="row mb-3" data-aos="fade-zoom-in"
+            data-aos-easing="ease-in-back"
+            data-aos-delay="300"
+            data-aos-offset="0">
+              <div class="col-md-6 mb-3 mb-md-0">
+                <input type="text" class="form-control bg-light border-0" placeholder="Name">
+              </div>
+              <div class="col-md-6">
+                <input type="email" class="form-control bg-light border-0" placeholder="E-Mail">
+              </div>
+            </div>
+            <div class="row mb-3">
+              <div class="col-md-6 mb-3 mb-md-0">
+                <input type="text" class="form-control bg-light border-0" placeholder="Phone Number">
+              </div>
+              <div class="col-md-6">
+                <input type="text" class="form-control bg-light border-0" placeholder="Your Website">
+              </div>
+            </div>
+            <div class="mb-3">
+              <textarea rows="5" class="form-control bg-light border-0" placeholder="Your Message Here"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary px-4 fw-semibold">SUBMIT NOW</button>
+          </form>
+        </div>
+
+        <!-- Contact Info with Icons -->
+        <div class="col-lg-4 bg-primary text-white p-5">
+          <h4 class="fw-bold mb-4">Contact Info</h4>
+
+          <div class="mb-4 d-flex">
+            <i class="bi bi-geo-alt-fill fs-4 me-3"></i>
+            <div>
+              <h6 class="fw-bold mb-1">USA Office</h6>
+              <p class="mb-0">127 Double Street, Dublin,</p>
+              <p>United Kingdom.</p>
+            </div>
+          </div>
+
+          <div class="mb-4 d-flex">
+            <i class="bi bi-telephone-fill fs-4 me-3"></i>
+            <div>
+              <h6 class="fw-bold mb-1">Telephone</h6>
+              <p class="mb-0">p: (+123) 555 8888</p>
+              <p>p: (+123) 555 8899</p>
+            </div>
+          </div>
+
+          <div class="mb-4 d-flex">
+            <i class="bi bi-envelope-fill fs-4 me-3"></i>
+            <div>
+              <h6 class="fw-bold mb-1">Mail Us</h6>
+              <p class="mb-0">E: support@rstheme.com</p>
+              <p>E: info@codesless.com</p>
+            </div>
+          </div>
+
+          <div class="d-flex">
+            <i class="bi bi-clock-fill fs-4 me-3"></i>
+            <div>
+              <h6 class="fw-bold mb-1">Opening Hours</h6>
+              <p class="mb-0">Mon-Fri: 10:00-18:00</p>
+              <p>Sat-Sun: 10:00-14:00</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===========================================footer=================================== -->
+    <!-- Newsletter -->
+  <section class="py-5 border-bottom border-secondary">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 mb-3 mb-md-0">
+          <h3 class="fw-bold">Newsletter Subscribe</h3>
+        </div>
+        <div class="col-md-6">
+          <form class="input-group">
+            <input type="email" class="form-control" placeholder="Your email address">
+            <button class="btn btn-primary" type="submit">
+              <i class="bi bi-send"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+  <div class="container-fluid bg-dark text-white pt-5">
+    <div class="row px-5">
+      <div class="col-md-4">
+        <h4>reobiz</h4>
+        <p>
+          We denounce with righteous indignation in and dislike men who are so
+          beguiled and to demo realized by the charms of pleasure moment...
+        </p>
+        <a href="#" class="btn btn-primary">DISCOVER MORE</a>
+      </div>
+  
+      <div class="col-md-4">
+        <h5>Contact Info</h5>
+        <p>374 William S Canning Blvd, Fall River MA 2721, USA</p>
+        <p>(+880)155-69569</p>
+        <p>info@company.com</p>
+        <p>10:00 - 17:00</p>
+      </div>
+  
+      <div class="col-md-4">
+        <h5>Latest Posts</h5>
+  
+        <div class="d-flex mb-3">
+          <img src="img/blog2-1-1-80x68.jpg" class="img-fluid me-2" style="width: 60px; height: 60px;" alt="">
+          <div>
+            <p class="mb-1">Soundtrack filma Lady Exclusive Music</p>
+            <small>September 6, 2019</small>
+          </div>
+        </div>
+  
+        <div class="d-flex mb-3">
+          <img src="img/blog3-1-1-80x68.jpg" class="img-fluid me-2" style="width: 60px; height: 60px;" alt="">
+          <div>
+            <p class="mb-1">Winged moved stars, fruit creature seed night.</p>
+            <small>September 6, 2019</small>
+          </div>
+        </div>
+  
+        <div class="d-flex">
+          <img src="img/blog4-1-1-80x68.jpg" class="img-fluid me-2" style="width: 60px; height: 60px;" alt="">
+          <div>
+            <p class="mb-1">Banks can now reschedule default loans</p>
+            <small>September 6, 2019</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <hr class="border-light mx-5">
+  
+    <div class="text-center py-3">
+      <small>©copyright 2023 Reobiz. Designed By RSTheme</small>
+    </div>
+  </div>
+  </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    AOS.init();
+  </script>
+
+</body>
+
+</html>
